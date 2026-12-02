@@ -5,18 +5,21 @@
 - 🌐 Site : [juan-fajardo.pages.dev](https://juan-fajardo.pages.dev)
 - 💼 LinkedIn : [linkedin.com/in/juan-fajardo-it](https://www.linkedin.com/in/juan-fajardo-it)
 
-## Projets
+## Labs
 
-| Projet | Contenu | Technologies |
+Chaque lab est documenté dans le dossier [`labs/`](labs/) : objectif, architecture, étapes, tests et difficultés rencontrées.
+
+| Lab | Contenu | Technologies |
 |---|---|---|
-| Infrastructure Windows Server | Domaine Active Directory, DNS, DHCP, NAT et accès VPN SSTP | Windows Server, AD, VMware |
-| Services réseau sous Linux | Routage, DHCP et DNS BIND9 (zones directe et inverse) | Debian, BIND9 |
-| Réseau segmenté et sécurisé | Découpage en VLAN et filtrage du trafic avec un pare-feu | VLAN, pare-feu |
-| Portfolio web | Ce dépôt : site statique déployé automatiquement sur Cloudflare | HTML, CSS, JS, Cloudflare |
+| [Infrastructure Windows Server](labs/01-windows-server/) | Domaine Active Directory, GPO, DNS, DHCP, NAT et accès VPN SSTP | Windows Server, AD, VMware |
+| [Services réseau sous Linux](labs/02-linux-debian/) | Routage, DHCP et DNS BIND9 (zones directe et inverse) | Debian, BIND9, Bash |
+| [Réseau segmenté et sécurisé](labs/03-vlan-pare-feu/) | Découpage en VLAN et filtrage du trafic avec un pare-feu | VLAN, pare-feu |
+| [Réseau Cisco multi-VLAN](labs/04-cisco-packet-tracer/) | Switchs, routeur, trunk, routage inter-VLAN et DHCP | Cisco, Packet Tracer |
+| [Homelab Proxmox](labs/05-homelab-proxmox/) | Virtualisation de tous les labs, réseaux internes, sauvegardes | Proxmox |
 
 ## Le site
 
-Site statique (HTML, CSS, JavaScript et Three.js pour les animations 3D), sans serveur ni base de données, hébergé sur Cloudflare Pages.
+Ce dépôt contient aussi le code de mon portfolio : site statique (HTML, CSS, JavaScript et Three.js pour les animations 3D), sans serveur ni base de données, hébergé sur Cloudflare Pages et redéployé automatiquement à chaque push.
 
 ### Modifier le site
 
