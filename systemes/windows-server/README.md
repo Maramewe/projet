@@ -2,7 +2,7 @@
 
 > Windows Server · Active Directory · GPO · DNS · DHCP · NAT · VPN SSTP
 
-**État :** 🚧 en cours de documentation
+**État :** en cours de documentation
 
 ## Objectif
 
