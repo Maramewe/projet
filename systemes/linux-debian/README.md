@@ -2,7 +2,7 @@
 
 > Debian · Bash · Routage · NAT · DHCP · DNS BIND9
 
-**État :** 🚧 en cours de documentation
+**État :** en cours de documentation
 
 ## Objectif
 

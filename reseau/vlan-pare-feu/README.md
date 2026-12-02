@@ -2,7 +2,7 @@
 
 > VLAN · Pare-feu · Règles de filtrage · Segmentation · DHCP
 
-**État :** 🚧 en cours de documentation
+**État :** en cours de documentation
 
 ## Objectif
 

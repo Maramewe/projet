@@ -2,7 +2,7 @@
 
 > Proxmox · Virtualisation · Bridges · Snapshots · Sauvegarde
 
-**État :** 🚧 en cours de documentation
+**État :** en cours de documentation
 
 ## Objectif
 

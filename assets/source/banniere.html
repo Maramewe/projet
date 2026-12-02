@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Bannière GitHub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=block" rel="stylesheet">
+<style>
+  /* Même identité que la bannière LinkedIn sombre, recadrée pour un README GitHub. */
+  :root {
+    --cyan: #38d6f5; --violet: #9b7bff; --blanc: #f4f8ff; --doux: #b9c7e3;
+    --fond: linear-gradient(115deg, #070d1f 0%, #0b1838 40%, #10245a 75%, #142a66 100%);
+    --bord: rgba(255,255,255,.11); --point: rgba(255,255,255,.07);
+    --titre: linear-gradient(90deg, #ffffff 0%, #dff6ff 50%, #38d6f5 100%);
+  }
+  html, body { margin: 0; width: 1280px; height: 340px; overflow: hidden; }
+  body {
+    position: relative; color: var(--blanc);
+    font-family: "Plus Jakarta Sans", sans-serif;
+    background: var(--fond);
+    border-radius: 18px; box-shadow: inset 0 0 0 1px var(--bord);
+  }
+  .halo { position: absolute; border-radius: 50%; filter: blur(90px); }
+  .h1 { width: 480px; height: 480px; left: 80px; top: -280px; background: rgba(56, 214, 245, .16); }
+  .h2 { width: 440px; height: 440px; right: 120px; bottom: -300px; background: rgba(155, 123, 255, .22); }
+  .grille {
+    position: absolute; inset: 0;
+    background-image: radial-gradient(var(--point) 1.2px, transparent 1.2px);
+    background-size: 26px 26px;
+    mask-image: linear-gradient(270deg, #000 0%, rgba(0,0,0,.6) 40%, transparent 70%);
+  }
+  svg.reseau { position: absolute; inset: 0; }
+
+  .contenu { position: absolute; left: 72px; top: 54px; }
+  .terminal { font-family: "JetBrains Mono", monospace; font-size: 17px; color: var(--cyan); opacity: .9; }
+  .terminal .invite { color: var(--violet); }
+  .terminal .curseur { display: inline-block; width: 9px; height: 18px; background: var(--cyan);
+                       vertical-align: -3px; margin-left: 4px; }
+  h1 {
+    margin: 14px 0 0; font-family: "Sora", sans-serif; font-weight: 800; font-size: 64px;
+    line-height: 1; letter-spacing: -1px;
+    background: var(--titre);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .titre { margin-top: 14px; font-family: "Sora", sans-serif; font-weight: 600; font-size: 24px; color: var(--blanc); }
+  .titre .point { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--violet);
+                  margin: 0 12px; vertical-align: 5px; }
+  .phrase { margin-top: 10px; font-size: 18px; color: var(--doux); font-weight: 500; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 10px; margin-top: 24px; padding: 9px 18px 9px 14px;
+    font-size: 17px; font-weight: 700; color: #06142e; border-radius: 12px;
+    background: linear-gradient(90deg, #38d6f5, #7fe7ff 60%, #c3b4ff);
+    box-shadow: 0 8px 28px rgba(56, 214, 245, .28);
+  }
+  .badge svg { width: 19px; height: 19px; stroke: #06142e; fill: none; stroke-width: 2.2;
+               stroke-linecap: round; stroke-linejoin: round; }
+
+  /* Version claire, pour les visiteurs en thème clair (choisie par ?theme=clair) */
+  html.clair { --cyan: #0a7ea4; --violet: #6b4fd8; --blanc: #0f1a2e; --doux: #4a5878; --discret: #6b7894;
+               --fond: linear-gradient(115deg, #ffffff 0%, #f3f6fc 55%, #e8eefb 100%);
+               --carte: rgba(15,26,46,.035); --bord: rgba(15,26,46,.11);
+               --tuile: linear-gradient(115deg, #ffffff, #eef2fb); }
+  html.clair { --point: rgba(15,26,46,.08); --titre: linear-gradient(90deg, #0f1a2e 0%, #1d3a9e 60%, #2348c9 100%); }
+  html.clair .h1 { background: rgba(56, 214, 245, .18); }
+  html.clair .h2 { background: rgba(155, 123, 255, .16); }
+</style>
+<script>if (new URLSearchParams(location.search).get("theme") === "clair") document.documentElement.classList.add("clair");</script>
+</head><body>
+<div class="halo h1"></div><div class="halo h2"></div>
+<div class="grille"></div>
+<svg class="reseau" width="1280" height="340" viewBox="0 0 1280 340">
+  <defs>
+    <linearGradient id="lien" x1="0" x2="1">
+      <stop offset="0" stop-color="#9b7bff"/><stop offset="1" stop-color="#38d6f5"/>
+    </linearGradient>
+  </defs>
+  <g id="liens" stroke="url(#lien)" stroke-width="1.1"></g>
+  <g id="noeuds"></g>
+</svg>
+
+<div class="contenu">
+  <div class="terminal"><span class="invite">maramewe@toulouse:~$</span> ls projets/<span class="curseur"></span></div>
+  <h1>Juan Fajardo</h1>
+  <div class="titre">Réseaux<span class="point"></span>Cloud<span class="point"></span>Cybersécurité</div>
+  <div class="phrase">Étudiant en Bachelor à IGENSIA Tech, Toulouse</div>
+  <div class="badge"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Recherche de stage à Toulouse · dès février 2027</div>
+</div>
+
+<script>
+  const clair = document.documentElement.classList.contains("clair");
+  const HALO = clair ? "#2348c9" : "#38d6f5", NOEUD = clair ? "#2348c9" : "#7fe7ff";
+  // Constellation à droite (graine fixe), plus discrète en allant vers le texte.
+  let g = 7; const r = () => (g = (g * 16807) % 2147483647) / 2147483647;
+  const n = [];
+  for (let i = 0; i < 40; i++) n.push([1280 - r() * 600, 18 + r() * 304, 1.6 + r() * 2.6]);
+  const liens = document.getElementById("liens"), noeuds = document.getElementById("noeuds");
+  const force = (x) => Math.max(0, (x - 680) / 600);
+  for (const a of n) for (const b of n) {
+    const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+    if (a[0] < b[0] && d < 140)
+      liens.insertAdjacentHTML("beforeend",
+        `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke-opacity="${(.32 * force((a[0] + b[0]) / 2)).toFixed(3)}"/>`);
+  }
+  for (const [x, y, t] of n) {
+    const o = (.2 + .6 * force(x)).toFixed(2);
+    noeuds.insertAdjacentHTML("beforeend",
+      `<circle cx="${x}" cy="${y}" r="${t * 2.4}" fill="${HALO}" fill-opacity="${(o * .12).toFixed(3)}"/>` +
+      `<circle cx="${x}" cy="${y}" r="${t}" fill="${NOEUD}" fill-opacity="${o}"/>`);
+  }
+</script>
+</body></html>

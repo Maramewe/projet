@@ -2,7 +2,7 @@
 
 > Cisco · Packet Tracer · VLAN · Trunk · Routage inter-VLAN · DHCP
 
-**État :** 🚧 en cours de documentation
+**État :** en cours de documentation
 
 ## Objectif
 
